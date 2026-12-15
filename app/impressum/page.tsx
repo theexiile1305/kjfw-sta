@@ -13,7 +13,7 @@ export default function ImpressumPage() {
   return (
     <article className="py-16 lg:py-24">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading title="Impressum" subtitle="Angaben gemäß § 5 TMG" />
+        <SectionHeading title="Impressum" subtitle="Angaben gemäß § 5 DDG" />
 
         <div className="mt-10 space-y-10 text-sm text-neutral-700">
           <section aria-labelledby="anbieter">
